@@ -622,5 +622,13 @@
     "summary": "Automated order-to-invoice engine handling payment detection, PDF generation, and multi-channel delivery in 5 seconds to eliminate manual billing errors and accelerate wholesale cashflow.",
     "post_urn": "6b35cb866fcef7f14c51d690",
     "card_path": "/home/runner/work/linkedin-b2b-automation/linkedin-b2b-automation/temp/latest_linkedin_card.jpg"
+  },
+  {
+    "timestamp": "2027-01-01 09:32:36 BST",
+    "theme_id": "booking_qualification_engine",
+    "headline": "Clinic A vs. Clinic B: The Appointment Booking Audit 🏥",
+    "summary": "Automated client qualification and calendar booking engine eliminating no-shows by 75% using multi-channel reminders and instant calendar sync for high-ticket practices and consultancies.",
+    "post_urn": "6b371e527dc5efb2730497a1",
+    "card_path": "/home/runner/work/linkedin-b2b-automation/linkedin-b2b-automation/temp/latest_linkedin_card.jpg"
   }
 ]
